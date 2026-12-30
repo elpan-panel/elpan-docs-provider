@@ -55,9 +55,8 @@ else. So do them before you create the first account:
 
 1. **Your own sign-in**: a second step, and a device with alerts on
    ([The provider panel](getting-started/the-provider-panel.md)).
-2. **[Hostnames](white-label/hostnames.md)**, then your
-   **[Brand](white-label/brand.md)**, which needs the **Sign-in and brand**
-   hostname.
+2. Your **[Brand](white-label/brand.md)** and
+   **[Hostnames](white-label/hostnames.md)**.
 3. **[Nameservers](white-label/nameservers.md)**, if your customers'
    domains should be delegated to names of yours.
 4. **[Mail Sender](white-label/mail-sender.md)**, so the panel's notices

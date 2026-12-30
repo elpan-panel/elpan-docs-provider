@@ -5,10 +5,10 @@ sidebar:
   order: 1
 ---
 
-By default, your customers sign in at the server's account panel (by
-default `control.<server hostname>`) under a plain brand named "Control
-Panel" (or under the product's brand if the server administrator lets your
-customers see the product). **White Label** › **Hostnames** puts your
+Without a hostname of yours, your customers sign in at the server's account
+panel (by default `control.<server hostname>`). Its sign-in page has the
+server's name and logo, or the product's; your [brand](./brand.md) shows once
+they are signed in. **White Label** › **Hostnames** puts your
 customers' control panel, sign-in pages and database tools on your own
 domain. The server administrator may switch off custom hostnames for your
 provider; the page says so when it is off.
@@ -20,11 +20,11 @@ You can add one hostname for each role:
 | Hostname | For | E.g. |
 | --- | --- | --- |
 | **Control panel** | Where your customers sign in and manage their accounts. | `panel.bromo-hosting.test` |
-| **Sign-in and brand** | The sign-in pages that carry your brand. Setting your name, logos and theme requires it. | `accounts.bromo-hosting.test` |
+| **Sign-in pages** | Sign-in pages of your own, with your [brand](./brand.md) and your footer. | `accounts.bromo-hosting.test` |
 | **phpMyAdmin**, **Adminer** | The database tools your customers open from their control panel. | `phpmyadmin.bromo-hosting.test` |
 
 For a panel fully under your name, add **Control panel** and **Sign-in
-and brand**; the database tools are optional.
+pages**; the database tools are optional.
 
 Webmail has no provider hostname: each of your customers' mail-enabled
 domains gets its own, by default `mail.<domain>`. Mail programs and phones

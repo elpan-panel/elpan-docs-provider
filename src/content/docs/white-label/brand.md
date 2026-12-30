@@ -1,6 +1,6 @@
 ---
 title: Brand
-description: "Setting your name, light and dark logos, wordmarks, footer, theme colours, the language of new accounts, support contact, and help link for your customers' control panel and mail."
+description: "Setting your name, light and dark logos, wordmarks, colours and fonts, the language of new accounts, support contact, help link and footer for your customers' control panel and mail, and what they see where you set nothing."
 sidebar:
   order: 2
 ---
@@ -9,27 +9,28 @@ sidebar:
 control panel, its sign-in pages, its About page and the mail the panel
 sends them.
 
-## Name and logo
+## Name, logo and look
 
-Click **Edit** on **Name and logo** to set your provider name, light and
-dark logos, light and dark wordmarks, and footer. This requires your
-**Sign-in and brand** hostname to be **In use** on
-[Hostnames](./hostnames.md); without one, your customers see a plain
-control panel named "Control Panel" with no logo.
+The name, the images, the colours, the corners and the fonts need no hostname
+of your own. Without a **Control panel** [hostname](./hostnames.md) your
+customers see them once they are signed in, and in their mail; the sign-in
+page they come through is the server's.
 
-Prepare up to four images, each a PNG, JPEG, WebP or SVG of at most 500 KB:
+What you leave out falls back in two parts, each as a whole:
 
-- a roughly square logo (**Brand Image**), shown beside your name;
-- a wide logo that includes your name (**Wordmark**), shown in place of
-  both;
-- a version of each for the dark theme, if yours are hard to see on a dark
-  background.
+| You set no | Your customers see |
+| --- | --- |
+| Name | A plain panel named "Control Panel", or the server's or the product's name and logo if the server administrator lets them see the product. Your own images stay hidden until there is a name. |
+| Look | The server's colours, corners and fonts. |
 
-## Theme
+So a name and a logo alone are enough: they show in the server's colours. A
+name without a logo gets a neutral mark, never another company's logo.
 
-Click **Edit** on **Theme** (also requires your **Sign-in and brand**
-hostname) to set the colours used on your customers' control panel, sign-in
-pages and system mail.
+### Move it to another server
+
+**Export** downloads all of it as one file, `theme.json`, images included, and
+**Import** on another server's **Brand** page takes it. The footer, the
+language and the support details are not in the file.
 
 ## Language
 
@@ -55,8 +56,9 @@ original.
 
 ## What your customers see
 
-Once your brand is set, your customers' About page shows your brand and
-support details rather than the product or the server, and newly added
-authenticator apps carry your brand name. A few low-level identifiers still
-name the server itself: the SSH and SFTP hostname, and the `Received`
-headers of outgoing mail.
+Once you have set a name, your customers' About page shows it with your
+support details, and newly added authenticator apps carry it. The product's
+version and license and the server's hostname are there too only if the
+server administrator lets your customers see the product. A few low-level
+identifiers still name the server itself: the SSH and SFTP hostname, and the
+`Received` headers of outgoing mail.
