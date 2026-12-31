@@ -147,7 +147,8 @@ unsuspend the account first.
 
 ## Back up an account now
 
-The server backs up every account on its own schedule. Before you change
+The server backs up every account on its own schedule, away from the server.
+The backups are incremental: each uploads only what changed. Before you change
 something in a customer's account, or terminate it, select **Back up now**
 on the account's **Backups** card: it backs up the home directory, every
 database and every mailbox. You can do this twice a day for an account.
