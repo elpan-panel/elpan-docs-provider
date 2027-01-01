@@ -14,11 +14,11 @@ this page is a US dollar.
 
 :::tip[A monthly allowance is enough for most]
 Give an account or a plan **AI Site Builder allowance**
-`fixed:4000000/P30D`: `$4` of model cost, which starts again in full every
-30 days. With a model like Claude Sonnet, that is about a new five-page
+`anchored:4M/P1M`: `$4` of model cost, which starts again in full each
+calendar month. With a model like Claude Sonnet, that is about a new five-page
 site and thirty changes; the models your server uses may cost more or
 less. Change
-the first number for more or less (`fixed:10000000/P30D` is `$10`), and
+the first number for more or less (`anchored:10M/P1M` is `$10`), and
 start low, because you can raise it at any time. The other kinds below are for
 spreading the use over the month.
 :::
@@ -50,14 +50,15 @@ the plan follows the allowance. Starting credits are granted once per
 account—raising the setting later does not top up accounts that already
 received starting credits.
 
-An allowance is one or more parts in the [rate
-notation](./hosting-plans.md#limits-written-as-a-rate), with amounts in
-tokens. Each part is one of three kinds, which differ in
+An allowance is one or more parts in the [rate limit
+notation](./rate-limit-notation.md), with amounts in
+tokens. Each part is one of four kinds, which differ in
 how the room comes back to your customer:
 
 | Part | Example | How the room comes back |
 | --- | --- | --- |
 | Fixed window | `fixed:1500000/PT5H` | 1.5 MTOK that comes back in full five hours after the first use. |
+| Anchored window | `anchored:4000000/P1M` | 4 MTOK that comes back in full when the next calendar month starts. |
 | Sliding window | `1500000/PT5H` | 1.5 MTOK in any five hours: room comes back as the oldest spends leave the five hours. |
 | Token bucket | `250000/PT1H/1500000` | Up to 1.5 MTOK saved up, refilled continuously at 250 kTOK an hour. |
 

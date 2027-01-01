@@ -23,7 +23,7 @@ them: without yours, the server's defaults apply.
 | | **Trusted devices** and **Approval on another device**: shortcuts for the second step | |
 | **Email Access Policy** | IMAP, POP3, sending (**Submission (SMTP) Access**), calendars and contacts (**DAV (CalDAV/CardDAV) Access**), and AI apps (**MCP (AI Apps) Access**) | On |
 | | **Sieve (ManageSieve) Access**: filter rules edited from a mail program | Off |
-| **Account Policy** | **Rate Limit**: how fast one mailbox can send | `1/PT1M/60`: one message a minute, up to 60 at once |
+| **Account Policy** | **Rate Limit**: how fast one mailbox can send | `1/PT1M/60`: one message a minute, up to 60 at once ([notation](./rate-limit-notation.md)) |
 | | **Allowed IP Addresses**: where mailbox users can sign in from | Anywhere |
 | | **Spam Score Threshold** | 6.0 |
 | | **Mailbox Quota** | No limit of its own |

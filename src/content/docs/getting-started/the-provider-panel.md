@@ -85,7 +85,7 @@ allows you (**Allowance**), and the most you can give any one account
   storage allowance of 100 GiB, the first way has room for ten accounts of
   10 GiB, however empty they are.
 - **Bandwidth**: counted in the same two ways, over the period under the
-  figure (`fixed:1T/P1M` is 1 TB each calendar month). Limits with another
+  figure (`anchored:1T/P1M` is 1 TB each calendar month). Limits with another
   period are counted by what they come to over this one: 10 GB each day is
   about 300 GB each month. When it is used up you cannot create accounts
   until there is room again; the accounts you have keep running.

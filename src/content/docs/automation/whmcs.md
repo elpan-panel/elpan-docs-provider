@@ -79,7 +79,7 @@ order's domain as its first domain, with its website and mail.
 The daily usage sync gives WHMCS each account's storage and its bandwidth
 of the month, with the monthly limit of each. A bandwidth limit comes from
 the hosting plan, or from the custom field `override_bandwidthLimit`
-(`fixed:100G/P1M`). To bill what goes over it instead of stopping websites,
+([`anchored:100G/P1M`](../hosting/rate-limit-notation.md)). To bill what goes over it instead of stopping websites,
 set **Only notify** and use WHMCS's overage settings.
 
 :::caution[Log in to Elpan and your own hostname]

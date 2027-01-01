@@ -56,23 +56,10 @@ these need a little more:
 
 ### Limits written as a rate
 
-**Outgoing script-mail limit**, **AI cost budget** and **AI Site Builder
-allowance** are an amount and a period, for example 4 MTOK every 30 days.
-The form says what an empty amount means for each.
-
-Choose **Custom** as the period for anything else: a burst, another period,
-or several limits at once. The limit is then written as text, in the
-notation below. **Webhook delivery limit** is always written this way, and
-so are all of these limits in the provider API and WHMCS, where AI limits
-are in tokens: 4 MTOK is `4000000`. The period is in ISO 8601: `PT1M` is
-one minute, `PT1H` one hour, `PT24H` one day, `P30D` thirty days.
-
-| Form | Means | Example |
-| --- | --- | --- |
-| `<amount>/<period>` | At most the amount in any such period. | `60/PT1M`: 60 in any minute. |
-| `<amount>/<period>/<burst>` | The amount per period on average, and up to the burst at once after a quiet time. | `100/PT1H/300`: 100 an hour, up to 300 at once. |
-| `fixed:<amount>/<period>` | The amount, whole again when the period ends. | `fixed:10000/PT24H`: 10000 a day. |
-| Several, joined with commas | Every part applies. | `60/PT1M,2000/PT1H` |
+**Bandwidth limit**, **AI cost budget**, **AI Site Builder allowance**,
+**Outgoing script-mail limit** and **Webhook delivery limit** are an amount and
+a period, such as `anchored:100G/P1M` for 100 GB each calendar month. How to
+write one is in [Rate limit notation](./rate-limit-notation.md).
 
 ## Deployments from git
 
