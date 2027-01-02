@@ -25,12 +25,13 @@ counts against that account's limits, which you set in the provider panel.
 | Restore a site, a database or a mailbox | [Backups](docset:account/files/backups) | |
 | Set up mail programs and phones | [Mail clients and webmail](docset:account/domain-users/mail-clients-and-webmail) | |
 
-Backups run by themselves, on a schedule that neither you nor your customer
-can change, and there is no button to start one. By default the files and
-each mailbox are copied every three days, and each database once a week;
-each backup's page in the account shows its schedule and how many copies
-are kept. Before a risky change, make a copy of your own: a database dump
-and an archive of the files.
+Backups run by themselves, on a schedule that the server administrator sets,
+for the whole server or for a [hosting plan](./hosting-plans.md#backups).
+Usually the files are copied every day, each mailbox every three days, and each
+database once a week; each backup's page in the account shows its schedule and
+how many copies are kept. Before a risky change, select **Back up now** on the
+account's page, which copies everything in the account, and wait until it is
+done.
 
 :::tip[Watch every account from one place]
 The provider panel has no list of the updates or backups of all your

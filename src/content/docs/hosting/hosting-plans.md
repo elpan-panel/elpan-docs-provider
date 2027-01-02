@@ -1,6 +1,6 @@
 ---
 title: Hosting Plans
-description: Creating and managing your own hosting plans, using plans offered to you, what each limit controls, applying plan changes atomically against your allowance, the limits of deployments from git of git servers and of Matrix servers, and detaching or deleting a plan.
+description: Creating and managing your own hosting plans, using plans offered to you, what each limit controls, applying plan changes atomically against your allowance, the limits of deployments from git of git servers and of Matrix servers, the backup schedule of a plan, and detaching or deleting a plan.
 sidebar:
   order: 2
 ---
@@ -133,6 +133,15 @@ new plan or account has 0, which means none.
 
 **Matrix servers per account**, under **Per account** on **Home**, is the
 most you can give one account.
+
+## Backups
+
+A plan's page shows how often the home directories, databases and mailboxes of
+its accounts are backed up, and how far back the copies go. Only the server
+administrator can change it, for the whole server or for one plan: ask for it
+when you want to sell, for example, a plan with daily database backups.
+
+An account that leaves the plan follows the server's schedule again.
 
 ## Detaching and deleting a plan
 
